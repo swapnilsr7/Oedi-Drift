@@ -1,17 +1,17 @@
 {
-  "run_at": "2026-11-28T11:26:49.261030+00:00",
-  "new_items": 101,
+  "run_at": "2026-11-29T11:38:21.576043+00:00",
+  "new_items": 61,
   "removed_duplicates": 0,
-  "removed_shopping_links": 11,
+  "removed_shopping_links": 12,
   "removed_excluded": 0,
-  "analysis_errors": 102,
-  "analysis_error_sample": "Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011ChVFAzhjBVv9iZZ8wYDJA'}",
+  "analysis_errors": 62,
+  "analysis_error_sample": "Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011ChX9rw9pXde5ipRQJddPa'}",
   "repaired": 0,
   "sources": [
     {
       "name": "ArchDaily",
       "status": "ok",
-      "new_items": 12
+      "new_items": 10
     },
     {
       "name": "1stDibs Introspective",
@@ -21,12 +21,12 @@
     {
       "name": "Architizer",
       "status": "ok",
-      "new_items": 1
+      "new_items": 0
     },
     {
       "name": "STIRworld",
       "status": "ok",
-      "new_items": 4
+      "new_items": 1
     },
     {
       "name": "Dezeen",
@@ -36,22 +36,22 @@
     {
       "name": "designboom architecture",
       "status": "ok",
-      "new_items": 1
+      "new_items": 0
     },
     {
       "name": "designboom design",
       "status": "ok",
-      "new_items": 1
+      "new_items": 0
     },
     {
       "name": "designboom",
       "status": "ok",
-      "new_items": 1
+      "new_items": 2
     },
     {
       "name": "Architectural Digest",
       "status": "ok",
-      "new_items": 6
+      "new_items": 1
     },
     {
       "name": "W. David Marx — Culture",
@@ -61,7 +61,7 @@
     {
       "name": "Wallpaper*",
       "status": "ok",
-      "new_items": 12
+      "new_items": 5
     },
     {
       "name": "Sleeper",
@@ -76,17 +76,17 @@
     {
       "name": "Core77",
       "status": "ok",
-      "new_items": 2
+      "new_items": 0
     },
     {
       "name": "Yanko Design",
       "status": "ok",
-      "new_items": 12
+      "new_items": 7
     },
     {
       "name": "Fast Company Co.Design",
       "status": "ok",
-      "new_items": 12
+      "new_items": 8
     },
     {
       "name": "Artforum",
@@ -102,12 +102,12 @@
     {
       "name": "Monocle",
       "status": "ok",
-      "new_items": 4
+      "new_items": 2
     },
     {
       "name": "Yatzer",
       "status": "ok",
-      "new_items": 0
+      "new_items": 1
     },
     {
       "name": "Contemporist",
@@ -117,7 +117,7 @@
     {
       "name": "Architectural Digest India",
       "status": "ok",
-      "new_items": 5
+      "new_items": 2
     },
     {
       "name": "Domus India",
@@ -127,12 +127,12 @@
     {
       "name": "Vogue",
       "status": "ok",
-      "new_items": 12
+      "new_items": 7
     },
     {
       "name": "Vogue India",
       "status": "ok",
-      "new_items": 4
+      "new_items": 3
     },
     {
       "name": "The Jewellery Editor",
