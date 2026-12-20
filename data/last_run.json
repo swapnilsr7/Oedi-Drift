@@ -1,32 +1,32 @@
 {
-  "run_at": "2026-12-19T08:57:09.250865+00:00",
-  "new_items": 106,
+  "run_at": "2026-12-20T09:04:42.062298+00:00",
+  "new_items": 63,
   "removed_duplicates": 0,
   "removed_shopping_links": 7,
   "removed_excluded": 0,
-  "analysis_errors": 107,
-  "analysis_error_sample": "400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011CiAokGznkYisptbqgF5t3, path: /v1/messages, type: invalid_request_error)",
+  "analysis_errors": 64,
+  "analysis_error_sample": "400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011CiCi8ZH16q1h8UXAdg9kL, path: /v1/messages, type: invalid_request_error)",
   "repaired": 0,
   "sources": [
     {
       "name": "ArchDaily",
       "status": "ok",
-      "new_items": 12
+      "new_items": 10
     },
     {
       "name": "1stDibs Introspective",
       "status": "ok",
-      "new_items": 2
+      "new_items": 0
     },
     {
       "name": "Architizer",
       "status": "ok",
-      "new_items": 2
+      "new_items": 0
     },
     {
       "name": "STIRworld",
       "status": "ok",
-      "new_items": 2
+      "new_items": 1
     },
     {
       "name": "Dezeen",
@@ -36,22 +36,22 @@
     {
       "name": "designboom architecture",
       "status": "ok",
-      "new_items": 2
+      "new_items": 0
     },
     {
       "name": "designboom design",
       "status": "ok",
-      "new_items": 2
+      "new_items": 1
     },
     {
       "name": "designboom",
       "status": "ok",
-      "new_items": 5
+      "new_items": 0
     },
     {
       "name": "Architectural Digest",
       "status": "ok",
-      "new_items": 6
+      "new_items": 0
     },
     {
       "name": "W. David Marx — Culture",
@@ -61,7 +61,7 @@
     {
       "name": "Wallpaper*",
       "status": "ok",
-      "new_items": 9
+      "new_items": 6
     },
     {
       "name": "Sleeper",
@@ -71,27 +71,27 @@
     {
       "name": "Hospitality Design",
       "status": "ok",
-      "new_items": 1
+      "new_items": 0
     },
     {
       "name": "Core77",
       "status": "ok",
-      "new_items": 2
+      "new_items": 0
     },
     {
       "name": "Yanko Design",
       "status": "ok",
-      "new_items": 12
+      "new_items": 8
     },
     {
       "name": "Fast Company Co.Design",
       "status": "ok",
-      "new_items": 12
+      "new_items": 8
     },
     {
       "name": "Artforum",
       "status": "ok",
-      "new_items": 6
+      "new_items": 0
     },
     {
       "name": "Hyperallergic",
@@ -117,7 +117,7 @@
     {
       "name": "Architectural Digest India",
       "status": "ok",
-      "new_items": 3
+      "new_items": 0
     },
     {
       "name": "Domus India",
@@ -132,7 +132,7 @@
     {
       "name": "Vogue India",
       "status": "ok",
-      "new_items": 5
+      "new_items": 6
     },
     {
       "name": "The Jewellery Editor",
