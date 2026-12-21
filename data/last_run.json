@@ -1,17 +1,17 @@
 {
-  "run_at": "2026-12-20T09:04:42.062298+00:00",
-  "new_items": 63,
+  "run_at": "2026-12-21T10:12:02.023570+00:00",
+  "new_items": 68,
   "removed_duplicates": 0,
   "removed_shopping_links": 7,
   "removed_excluded": 0,
-  "analysis_errors": 64,
-  "analysis_error_sample": "400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011CiCi8ZH16q1h8UXAdg9kL, path: /v1/messages, type: invalid_request_error)",
+  "analysis_errors": 69,
+  "analysis_error_sample": "400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011CiEh5GZyRGTE5AaAb6aGc, path: /v1/messages, type: invalid_request_error)",
   "repaired": 0,
   "sources": [
     {
       "name": "ArchDaily",
       "status": "ok",
-      "new_items": 10
+      "new_items": 12
     },
     {
       "name": "1stDibs Introspective",
@@ -36,7 +36,7 @@
     {
       "name": "designboom architecture",
       "status": "ok",
-      "new_items": 0
+      "new_items": 1
     },
     {
       "name": "designboom design",
@@ -46,7 +46,7 @@
     {
       "name": "designboom",
       "status": "ok",
-      "new_items": 0
+      "new_items": 1
     },
     {
       "name": "Architectural Digest",
@@ -61,7 +61,7 @@
     {
       "name": "Wallpaper*",
       "status": "ok",
-      "new_items": 6
+      "new_items": 9
     },
     {
       "name": "Sleeper",
@@ -71,7 +71,7 @@
     {
       "name": "Hospitality Design",
       "status": "ok",
-      "new_items": 0
+      "new_items": 1
     },
     {
       "name": "Core77",
@@ -81,12 +81,12 @@
     {
       "name": "Yanko Design",
       "status": "ok",
-      "new_items": 8
+      "new_items": 6
     },
     {
       "name": "Fast Company Co.Design",
       "status": "ok",
-      "new_items": 8
+      "new_items": 9
     },
     {
       "name": "Artforum",
@@ -102,12 +102,12 @@
     {
       "name": "Monocle",
       "status": "ok",
-      "new_items": 4
+      "new_items": 1
     },
     {
       "name": "Yatzer",
       "status": "ok",
-      "new_items": 0
+      "new_items": 1
     },
     {
       "name": "Contemporist",
@@ -117,7 +117,7 @@
     {
       "name": "Architectural Digest India",
       "status": "ok",
-      "new_items": 0
+      "new_items": 3
     },
     {
       "name": "Domus India",
@@ -127,12 +127,12 @@
     {
       "name": "Vogue",
       "status": "ok",
-      "new_items": 12
+      "new_items": 10
     },
     {
       "name": "Vogue India",
       "status": "ok",
-      "new_items": 6
+      "new_items": 5
     },
     {
       "name": "The Jewellery Editor",
