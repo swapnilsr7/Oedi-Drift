@@ -1,17 +1,17 @@
 {
-  "run_at": "2026-12-26T09:30:18.944554+00:00",
-  "new_items": 60,
+  "run_at": "2026-12-27T09:54:16.836235+00:00",
+  "new_items": 56,
   "removed_duplicates": 0,
   "removed_shopping_links": 7,
   "removed_excluded": 0,
-  "analysis_errors": 61,
-  "analysis_error_sample": "400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011CiQ6wLgdTCwmA564HiYp1, path: /v1/messages, type: invalid_request_error)",
+  "analysis_errors": 57,
+  "analysis_error_sample": "400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011CiS2aFjBwJjq2G8Erdw5Z, path: /v1/messages, type: invalid_request_error)",
   "repaired": 0,
   "sources": [
     {
       "name": "ArchDaily",
       "status": "ok",
-      "new_items": 12
+      "new_items": 8
     },
     {
       "name": "1stDibs Introspective",
@@ -26,7 +26,7 @@
     {
       "name": "STIRworld",
       "status": "ok",
-      "new_items": 1
+      "new_items": 0
     },
     {
       "name": "Dezeen",
@@ -36,12 +36,12 @@
     {
       "name": "designboom architecture",
       "status": "ok",
-      "new_items": 1
+      "new_items": 2
     },
     {
       "name": "designboom design",
       "status": "ok",
-      "new_items": 1
+      "new_items": 0
     },
     {
       "name": "designboom",
@@ -61,7 +61,7 @@
     {
       "name": "Wallpaper*",
       "status": "ok",
-      "new_items": 3
+      "new_items": 5
     },
     {
       "name": "Sleeper",
@@ -81,7 +81,7 @@
     {
       "name": "Yanko Design",
       "status": "ok",
-      "new_items": 8
+      "new_items": 6
     },
     {
       "name": "Fast Company Co.Design",
@@ -117,7 +117,7 @@
     {
       "name": "Architectural Digest India",
       "status": "ok",
-      "new_items": 0
+      "new_items": 1
     },
     {
       "name": "Domus India",
@@ -127,12 +127,12 @@
     {
       "name": "Vogue",
       "status": "ok",
-      "new_items": 12
+      "new_items": 10
     },
     {
       "name": "Vogue India",
       "status": "ok",
-      "new_items": 5
+      "new_items": 7
     },
     {
       "name": "The Jewellery Editor",
